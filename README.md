@@ -10,7 +10,6 @@
 
 ## 🚀 About Me
 
-- 🌐 New to Open Source
 - 🌱 I'm currently learning everything xD
 - ⚡ Fun fact: **I love tech, music, and sports**
 - 📫 How to reach me: **kevthummar178@gmail.com**
